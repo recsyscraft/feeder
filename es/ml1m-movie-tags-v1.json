@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "movie_id": { "type": "keyword" },
+      "tags": { "type": "keyword" },
+      "popularity_score": { "type": "double" }
+    }
+  }
+}

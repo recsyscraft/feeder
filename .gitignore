@@ -1,0 +1,12 @@
+/target/
+/.idea/
+*.iml
+/.vscode/
+__pycache__/
+*.py[cod]
+/.venv/
+/data/
+*.bulk.ndjson
+.env
+.env.local
+/dependency-reduced-pom.xml
